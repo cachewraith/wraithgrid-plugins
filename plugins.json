@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "plugins": [
+    {
+      "id": "checklist",
+      "repo": "cachewraith/wraithgrid-plugins",
+      "commit": "6506d1ba0377251e9ec7761ffb87511171146b0e",
+      "path": "samples/checklist",
+      "version": "1.0.0",
+      "files": {
+        "wraithgrid-plugin.json": "99c018245eed352f9f64a5e3b0061dcdd6f85f77e85cc7c23715d44df3e92805",
+        "plugin.wasm": "2c5e96d995a0cae45f10203bf10ff85132db0f4f7a14d9e0f1e7cb28f9ae100f",
+        "screenshot.png": "f33eec17cf2d4e8721abe1756b8367cdb37cba0e6993b9dffdd73611de7298ed"
+      },
+      "permissions": []
+    },
+    {
+      "id": "notes",
+      "repo": "cachewraith/wraithgrid-plugins",
+      "commit": "6506d1ba0377251e9ec7761ffb87511171146b0e",
+      "path": "samples/notes",
+      "version": "1.0.0",
+      "files": {
+        "wraithgrid-plugin.json": "22ab6d52dbb79261196a1e2c0f2d00c54709e9321de0408d913f066f46bcb156",
+        "plugin.wasm": "3b241c49f33bab6fd5705a7fef80d0f2d26c6d9413d2f2178c6604b6e28eaa0d",
+        "screenshot.png": "df08a1b8bc4cd0846a8f36381892793abf0df11690523fffb2dce6fcb1d33892"
+      },
+      "permissions": []
+    }
+  ],
+  "blocked": []
+}
