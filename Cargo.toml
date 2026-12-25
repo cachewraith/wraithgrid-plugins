@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = ["sdk", "samples/*"]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+publish = false
+
+# Small files: a plugin is loaded each time the app starts.
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
